@@ -1,0 +1,7 @@
+{
+  "files.exclude": {
+    "**/*.exe": true,
+    "**/*.EXE": true,
+    "**/*.OBJ": true
+  }
+}
